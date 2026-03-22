@@ -152,18 +152,18 @@ export function SiteNav({ items, ariaLabel, variant = "header" }: SiteNavProps) 
       {isMobileMenuOpen ? (
         <div className="mobile-nav-panel fixed inset-0 z-40 md:hidden">
           <div
-            className="absolute inset-0 bg-[rgba(27,21,18,0.18)] backdrop-blur-[2px]"
+            className="absolute inset-0 bg-[rgba(27,21,18,0.34)] backdrop-blur-[3px]"
             aria-hidden="true"
             onClick={() => setIsMobileMenuOpen(false)}
           />
           <nav
             aria-label={ariaLabel}
             id={mobileMenuId}
-            className="relative flex min-h-screen flex-col justify-start px-5 pb-8 pt-24"
+            className="mobile-nav-drawer absolute inset-y-0 right-0 flex w-[min(24rem,88vw)] flex-col justify-start px-5 pb-8 pt-24"
           >
             <div className="mb-6 max-w-[18rem]">
               <p className="text-[0.72rem] uppercase tracking-[0.3em] text-stone-500">Navigation</p>
-              <p className="mt-3 text-sm leading-6 text-stone-600">
+              <p className="mt-3 text-sm leading-6 text-stone-700">
                 Explore Bianca&apos;s profile, repertoire, performance gallery, private events, and contact details.
               </p>
             </div>
@@ -175,7 +175,7 @@ export function SiteNav({ items, ariaLabel, variant = "header" }: SiteNavProps) 
                   "mobile-nav-item inline-flex min-h-14 items-center justify-between rounded-[1.4rem] border px-4 py-4 text-left text-[0.82rem] uppercase tracking-[0.22em] no-underline transition",
                   isActive
                     ? "border-bronze bg-bronze text-parchment shadow-[0_18px_40px_rgba(108,66,41,0.18)]"
-                    : "border-bronze/10 bg-white/78 text-ink shadow-[0_14px_34px_rgba(33,28,25,0.08)] hover:border-bronze/35 hover:bg-white"
+                    : "border-bronze/12 bg-[#fffaf4] text-ink shadow-[0_14px_34px_rgba(33,28,25,0.08)] hover:border-bronze/35 hover:bg-white"
                 ].join(" ");
 
                 return (
@@ -202,7 +202,7 @@ export function SiteNav({ items, ariaLabel, variant = "header" }: SiteNavProps) 
               })}
             </ul>
 
-            <div className="mt-auto pt-8 text-[0.72rem] uppercase tracking-[0.22em] text-stone-500">
+            <div className="mt-auto pt-8 text-[0.72rem] uppercase tracking-[0.22em] text-stone-600">
               LRSM BA (Hons) IGP
             </div>
           </nav>
