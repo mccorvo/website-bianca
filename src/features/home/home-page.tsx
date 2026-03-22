@@ -45,7 +45,7 @@ export function HomePage() {
             <div className="max-w-[38rem] pb-2 sm:pb-4 lg:pb-8">
               <p className="text-[0.72rem] uppercase tracking-[0.34em] text-white/72">{siteConfig.credentialsLine}</p>
               <h1 className="mt-5 max-w-[8.5ch] font-display text-5xl leading-[0.92] sm:text-6xl lg:text-[5.75rem] xl:text-[6.5rem]">
-                {siteConfig.siteName}
+                Bianca <span className="whitespace-nowrap">von Oppell</span>
               </h1>
               <p className="mt-6 max-w-xl text-sm leading-6 text-white/80 sm:text-base sm:leading-7 lg:text-lg lg:leading-8">
                 {heroSupportLine}

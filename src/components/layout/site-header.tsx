@@ -13,7 +13,7 @@ export function SiteHeader() {
             href="/"
             className="max-w-[16rem] font-display text-[1.55rem] leading-tight tracking-[0.08em] text-ink no-underline sm:text-[1.8rem] md:max-w-xs md:text-[1.95rem]"
           >
-            Bianca von Oppell
+            Bianca <span className="whitespace-nowrap">von Oppell</span>
           </Link>
           <SiteNav items={siteConfig.navigation} ariaLabel="Primary navigation" variant="header" />
         </div>

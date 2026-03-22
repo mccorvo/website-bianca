@@ -24,6 +24,9 @@ type SubmissionState =
   | { status: "error"; message: string };
 
 const fallbackSubmissionError = "The enquiry could not be sent right now. Please try again later.";
+const visibleContactFieldDefinitions = contactFieldDefinitions.filter(
+  (field) => field.name !== "firstName" && field.name !== "lastName"
+);
 
 export function ContactForm({ submitLabel = "Send enquiry" }: ContactFormProps) {
   const [values, setValues] = useState(contactFormInitialValues);
@@ -57,7 +60,7 @@ export function ContactForm({ submitLabel = "Send enquiry" }: ContactFormProps) 
   }
 
   function focusFirstInvalidField(nextErrors: ContactFormErrors) {
-    for (const field of contactFieldDefinitions) {
+    for (const field of visibleContactFieldDefinitions) {
       if (nextErrors[field.name]) {
         fieldRefs.current[field.name]?.focus();
         break;
@@ -159,15 +162,6 @@ export function ContactForm({ submitLabel = "Send enquiry" }: ContactFormProps) 
         <h2 id="contact-form-heading" className="font-display text-3xl text-ink">
           Booking enquiry form
         </h2>
-        <p id="contact-form-description" className="max-w-prose text-sm leading-6 text-stone-600">
-          Use the form to send a booking enquiry. The required details are checked before submission, and the page
-          reports the server result honestly.
-        </p>
-      </div>
-
-      <div className="rounded-[1.6rem] border border-stone-200 bg-stone-50/80 px-4 py-3 text-sm leading-6 text-stone-700">
-        Required fields are reviewed in the browser first. If everything looks valid, the form posts to Bianca&apos;s
-        contact endpoint and shows whether delivery succeeded.
       </div>
 
       {hasSubmitted && invalidFieldCount > 0 ? (
@@ -188,7 +182,7 @@ export function ContactForm({ submitLabel = "Send enquiry" }: ContactFormProps) 
       ) : null}
 
       <div className="grid gap-5 sm:grid-cols-2">
-        {contactFieldDefinitions.map((field) => (
+        {visibleContactFieldDefinitions.map((field) => (
           <div key={field.name} className={field.inputType === "textarea" ? "sm:col-span-2" : undefined}>
             <ContactFormField
               field={field}
@@ -210,9 +204,6 @@ export function ContactForm({ submitLabel = "Send enquiry" }: ContactFormProps) 
         >
           {isSubmitting ? "Sending..." : submitLabel}
         </button>
-        <p className="text-sm text-stone-600">
-          Pressing the button runs the on-page checks first, then attempts to submit the enquiry online.
-        </p>
         <div aria-live="polite" aria-atomic="true">
           {submissionState.status === "success" ? (
             <p
