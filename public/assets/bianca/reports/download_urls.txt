@@ -1,0 +1,15 @@
+home_hero	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/9a4aa9c9-52bc-433c-8ee6-ff54971ef02b/20220820_140140793_iOS.jpg
+home_about_portrait	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/07577cfa-8efa-4427-adae-9133c77477d6/IMG_6347.jpg
+about_main_portrait	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/dbcffb37-eecd-40cf-92b0-74d55c530c32/20220819_170557000_iOS%2B1.jpg
+contact_portrait	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/c3240611-07df-49ad-a3e6-78e5a4b24340/20220820_135947302_iOS.jpg
+private_events_image	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/105046e5-65c2-4e17-9bca-c0ba8ec8eb89/IMG_6352.jpg
+gallery_01	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/a6afdec4-0ebb-4fa3-b208-a50bad9f5ed9/20220804_161417959_iOS.jpg
+gallery_02	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/7806cd00-0b57-4bb2-8d64-2baacd074fcb/IMG_8083.jpg
+gallery_03	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/22203fba-e3ad-43b5-9ad4-7f3110fc4721/IMG_4553.JPG
+gallery_04	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/357e9b16-b3a4-4060-86e6-695e38c212fd/20220726_215112887_iOS.jpg
+gallery_05	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/637d6c76-f4b7-47b4-b7cc-8c2cda6f6759/IMG_4517.JPG
+gallery_06	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/8b2d7f12-a6aa-42bd-817f-fc11c498a0b6/69a9d9d3-49ce-4bdf-88cb-b7f837274d0c.JPG
+gallery_07	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/11c48f49-b0e5-4ac9-afa6-19739c08966e/20220726_215134043_iOS.jpg
+gallery_08	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/f178bc20-c182-4b72-9060-34be5074b053/6a0d7d72-f6e1-4a97-80d3-daeaf449d3dc.jpg
+gallery_09	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/af59ed33-6105-4aec-924b-6563f6847892/70ac29c9-fb35-440f-9bc0-f13716d2a76f.JPG
+gallery_10	https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/b2a0a147-6159-43cd-bc91-284b5c38399a/IMG_4513.JPG

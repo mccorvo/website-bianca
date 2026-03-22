@@ -1,0 +1,385 @@
+{
+  "site_name": "Bianca von Oppell",
+  "site_url": "https://www.bvonoppell.com/",
+  "platform_inference": "Squarespace-hosted media (based on image CDN URLs).",
+  "pages": [
+    {
+      "slug": "/",
+      "url": "https://www.bvonoppell.com/",
+      "title": "Home",
+      "headings": [
+        "About Me",
+        "GALLERY"
+      ],
+      "cta": [
+        "Learn more"
+      ],
+      "assets": [
+        "home_hero",
+        "home_about_portrait"
+      ],
+      "summary": "Homepage with hero image, short artist intro, link to About page, and gallery preview."
+    },
+    {
+      "slug": "/about",
+      "url": "https://www.bvonoppell.com/about",
+      "title": "About",
+      "headings": [
+        "About Me",
+        "PREVIOUS EXPERTISE"
+      ],
+      "cta": [],
+      "assets": [
+        "about_main_portrait"
+      ],
+      "summary": "Long-form biography, training, recent highlights, and earlier performance background."
+    },
+    {
+      "slug": "/gallery",
+      "url": "https://www.bvonoppell.com/gallery",
+      "title": "Gallery",
+      "headings": [],
+      "cta": [],
+      "assets": [
+        "gallery_01",
+        "gallery_02",
+        "gallery_03",
+        "gallery_04",
+        "gallery_05",
+        "gallery_06",
+        "gallery_07",
+        "gallery_08",
+        "gallery_09",
+        "gallery_10"
+      ],
+      "summary": "Ten-image performance gallery."
+    },
+    {
+      "slug": "/private-events",
+      "url": "https://www.bvonoppell.com/private-events",
+      "title": "Private Events",
+      "headings": [
+        "Looking for a singer?"
+      ],
+      "cta": [
+        "Enquire Now"
+      ],
+      "assets": [
+        "private_events_image"
+      ],
+      "summary": "Service page for weddings, baptisms, funerals, corporate functions, and other events."
+    },
+    {
+      "slug": "/contact",
+      "url": "https://www.bvonoppell.com/contact",
+      "title": "Contact",
+      "headings": [
+        "Contact"
+      ],
+      "cta": [
+        "SEND"
+      ],
+      "assets": [
+        "contact_portrait"
+      ],
+      "summary": "Contact page with portrait plus contact form."
+    }
+  ],
+  "navigation": [
+    "Home",
+    "About",
+    "Gallery",
+    "Private Events",
+    "Contact"
+  ],
+  "footer_navigation": [
+    "Home",
+    "About",
+    "Gallery",
+    "Private Events",
+    "Studio",
+    "Contact"
+  ],
+  "external_links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/bvonoppell?igsh=MWp2dnlwY2thdms5ZQ%3D%3D&utm_source=qr"
+    }
+  ],
+  "contact_form_fields": [
+    "Name (required)",
+    "First Name",
+    "Last Name",
+    "Email (required)",
+    "Phone",
+    "Message (required)"
+  ],
+  "observations": [
+    "Footer contains a Studio link, but /studio returns 404.",
+    "A /cart route exists, likely platform-generated, but appears empty from the extracted text view.",
+    "No surfaced audio/video embeds were detected in the text extraction of Home/Gallery."
+  ],
+  "limitations": [
+    "This package contains public images plus site structure summaries.",
+    "CSS/JS bundle URLs were not extracted in this environment. Use crawl_public_assets.py locally to mirror remaining public assets.",
+    "Font files are intentionally not collected."
+  ],
+  "asset_count": 15,
+  "assets": [
+    {
+      "asset_id": "home_hero",
+      "page_slug": "/",
+      "page_url": "https://www.bvonoppell.com/",
+      "role": "hero",
+      "label": "Homepage hero image",
+      "credit": "Unison Shot",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/9a4aa9c9-52bc-433c-8ee6-ff54971ef02b/20220820_140140793_iOS.jpg",
+      "local_path": "home/home_hero.webp",
+      "notes": "Top hero image on homepage.",
+      "exists": true,
+      "bytes": 282994,
+      "format": "WEBP",
+      "width": 2500,
+      "height": 1775,
+      "sha256": "5528295872c6d10b62df8f124aa2586bd83ff6a3a13a262f39f89b4915fd764d"
+    },
+    {
+      "asset_id": "home_about_portrait",
+      "page_slug": "/",
+      "page_url": "https://www.bvonoppell.com/",
+      "role": "section-image",
+      "label": "About section portrait on homepage",
+      "credit": null,
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/07577cfa-8efa-4427-adae-9133c77477d6/IMG_6347.jpg",
+      "local_path": "home/home_about_portrait.webp",
+      "notes": "Image paired with the About Me text on homepage.",
+      "exists": true,
+      "bytes": 491690,
+      "format": "WEBP",
+      "width": 2499,
+      "height": 3333,
+      "sha256": "457deca866b40b192552c9acbd754d5075b50600c6e069b499defbabeabed6c0"
+    },
+    {
+      "asset_id": "about_main_portrait",
+      "page_slug": "/about",
+      "page_url": "https://www.bvonoppell.com/about",
+      "role": "page-image",
+      "label": "About page portrait",
+      "credit": "Unison Shot",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/dbcffb37-eecd-40cf-92b0-74d55c530c32/20220819_170557000_iOS%2B1.jpg",
+      "local_path": "about/about_main_portrait.webp",
+      "notes": "Single image used on About page.",
+      "exists": true,
+      "bytes": 500578,
+      "format": "WEBP",
+      "width": 2147,
+      "height": 3816,
+      "sha256": "3c0c7b66fbc05d886941545f7e87c6046e8192fe0e23ac74be65f01d61b83a8a"
+    },
+    {
+      "asset_id": "contact_portrait",
+      "page_slug": "/contact",
+      "page_url": "https://www.bvonoppell.com/contact",
+      "role": "page-image",
+      "label": "Contact page portrait",
+      "credit": "Unison Shot",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/c3240611-07df-49ad-a3e6-78e5a4b24340/20220820_135947302_iOS.jpg",
+      "local_path": "contact/contact_portrait.webp",
+      "notes": "Single image used on Contact page.",
+      "exists": true,
+      "bytes": 1002038,
+      "format": "WEBP",
+      "width": 2500,
+      "height": 3750,
+      "sha256": "e1640a54cf8eb93a7365cf87cbcc642451569ea44e99e6c55aee825345fedcea"
+    },
+    {
+      "asset_id": "private_events_image",
+      "page_slug": "/private-events",
+      "page_url": "https://www.bvonoppell.com/private-events",
+      "role": "page-image",
+      "label": "Private Events page image",
+      "credit": null,
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/105046e5-65c2-4e17-9bca-c0ba8ec8eb89/IMG_6352.jpg",
+      "local_path": "private-events/private_events_image.webp",
+      "notes": "Image on the Private Events page.",
+      "exists": true,
+      "bytes": 184926,
+      "format": "WEBP",
+      "width": 2083,
+      "height": 1667,
+      "sha256": "718e742f692aae2c0f899a18453faafe4e4267b5bf4abed514d77d941dda2af6"
+    },
+    {
+      "asset_id": "gallery_01",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Carmen (OperaSoc Leeds)",
+      "credit": "OperaSoc Leeds",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/a6afdec4-0ebb-4fa3-b208-a50bad9f5ed9/20220804_161417959_iOS.jpg",
+      "local_path": "gallery/gallery_01_carmen_operasoc_leeds.webp",
+      "notes": "Gallery item 1.",
+      "exists": true,
+      "bytes": 50482,
+      "format": "WEBP",
+      "width": 640,
+      "height": 960,
+      "sha256": "c0967cf57472dff310e6a584203110cc2e7c9d9f9964cea6e33ce980475a74d1"
+    },
+    {
+      "asset_id": "gallery_02",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "An Evening of Aria and Lied - Palais Ehrbar",
+      "credit": "Klavier: Mennan Bërveniku",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/7806cd00-0b57-4bb2-8d64-2baacd074fcb/IMG_8083.jpg",
+      "local_path": "gallery/gallery_02_palais_ehrbar.webp",
+      "notes": "Gallery item 2.",
+      "exists": true,
+      "bytes": 127032,
+      "format": "WEBP",
+      "width": 1170,
+      "height": 1454,
+      "sha256": "40e48b9cda6098e5388b047152d8e3c37536386ccb2cb6fe4ed87bcb7f075e61"
+    },
+    {
+      "asset_id": "gallery_03",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "The Dragon of Wantley (OperaSoc Leeds)",
+      "credit": "OperaSoc Leeds",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/22203fba-e3ad-43b5-9ad4-7f3110fc4721/IMG_4553.JPG",
+      "local_path": "gallery/gallery_03_dragon_of_wantley.webp",
+      "notes": "Gallery item 3.",
+      "exists": true,
+      "bytes": 76108,
+      "format": "WEBP",
+      "width": 640,
+      "height": 960,
+      "sha256": "fe565fa8e2c8a38e3dff08bad908bdddc5814bb346d765c2844bd640781670ff"
+    },
+    {
+      "asset_id": "gallery_04",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Carmen - Oper Burg Gars",
+      "credit": "Oper Burg Gars",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/357e9b16-b3a4-4060-86e6-695e38c212fd/20220726_215112887_iOS.jpg",
+      "local_path": "gallery/gallery_04_carmen_oper_burg_gars_1.webp",
+      "notes": "Gallery item 4.",
+      "exists": true,
+      "bytes": 183130,
+      "format": "WEBP",
+      "width": 1364,
+      "height": 2048,
+      "sha256": "6ca0bd6d9b4d277ca82874825e14a8e508c4a9702c083f03e57bee0204b6f4d9"
+    },
+    {
+      "asset_id": "gallery_05",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Sneaky Experience portrait",
+      "credit": "Sneaky Experience",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/637d6c76-f4b7-47b4-b7cc-8c2cda6f6759/IMG_4517.JPG",
+      "local_path": "gallery/gallery_05_sneaky_experience.webp",
+      "notes": "Gallery item 5.",
+      "exists": true,
+      "bytes": 77964,
+      "format": "WEBP",
+      "width": 720,
+      "height": 960,
+      "sha256": "6ff77375c1643b9199891253e41f8484f87077b59fdf669c297da769d1f1d214"
+    },
+    {
+      "asset_id": "gallery_06",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Aida - Oper Burg Gars",
+      "credit": "Oper Burg Gars",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/8b2d7f12-a6aa-42bd-817f-fc11c498a0b6/69a9d9d3-49ce-4bdf-88cb-b7f837274d0c.JPG",
+      "local_path": "gallery/gallery_06_aida_oper_burg_gars.webp",
+      "notes": "Gallery item 6.",
+      "exists": true,
+      "bytes": 323236,
+      "format": "WEBP",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "9ab6aa31b5683c89a7316923d83345608769bc8f32ed7b0e11fd15fe1ea92f9b"
+    },
+    {
+      "asset_id": "gallery_07",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Carmen - Oper Burg Gars (ensemble shot)",
+      "credit": "Oper Burg Gars",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/11c48f49-b0e5-4ac9-afa6-19739c08966e/20220726_215134043_iOS.jpg",
+      "local_path": "gallery/gallery_07_carmen_oper_burg_gars_2.webp",
+      "notes": "Gallery item 7.",
+      "exists": true,
+      "bytes": 338516,
+      "format": "WEBP",
+      "width": 2048,
+      "height": 1364,
+      "sha256": "b0346eff452659ef2461cc90e8168c03acecab7c935e568c5fb632c02e872664"
+    },
+    {
+      "asset_id": "gallery_08",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Accademia di Dame 1697",
+      "credit": "Simon Kupferschmied",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/f178bc20-c182-4b72-9060-34be5074b053/6a0d7d72-f6e1-4a97-80d3-daeaf449d3dc.jpg",
+      "local_path": "gallery/gallery_08_accademia_di_dame.webp",
+      "notes": "Gallery item 8.",
+      "exists": true,
+      "bytes": 190942,
+      "format": "WEBP",
+      "width": 1420,
+      "height": 1123,
+      "sha256": "967b4df2fd209c23b62976fb133e00fbda5e4e8c0a652cb6626e9c75fc6d51a1"
+    },
+    {
+      "asset_id": "gallery_09",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Bach & Beyond Concert - MUK Konzertsaal",
+      "credit": "Cembalo: Carsten Lorenz",
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/af59ed33-6105-4aec-924b-6563f6847892/70ac29c9-fb35-440f-9bc0-f13716d2a76f.JPG",
+      "local_path": "gallery/gallery_09_bach_beyond.webp",
+      "notes": "Gallery item 9.",
+      "exists": true,
+      "bytes": 96788,
+      "format": "WEBP",
+      "width": 1330,
+      "height": 991,
+      "sha256": "9a0996166779bf0b2e99d5ca85a76f5699130814f8bace6b20e16f8d0f39a3c3"
+    },
+    {
+      "asset_id": "gallery_10",
+      "page_slug": "/gallery",
+      "page_url": "https://www.bvonoppell.com/gallery",
+      "role": "gallery-item",
+      "label": "Couperin - Lecons de Tenebres",
+      "credit": null,
+      "source_url": "https://images.squarespace-cdn.com/content/v1/66a37a613850a43452e9895f/b2a0a147-6159-43cd-bc91-284b5c38399a/IMG_4513.JPG",
+      "local_path": "gallery/gallery_10_couperin_lecons.webp",
+      "notes": "Gallery item 10.",
+      "exists": true,
+      "bytes": 198490,
+      "format": "WEBP",
+      "width": 1645,
+      "height": 1260,
+      "sha256": "e13d94faf80a38ed4671176ed11da68b8e5330fde0d6c168c168f9632b5a5a7a"
+    }
+  ]
+}
