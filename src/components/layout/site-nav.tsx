@@ -26,6 +26,7 @@ export function SiteNav({ items, ariaLabel, variant = "header" }: SiteNavProps) 
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navItems = filterActivePublicNavItems(items);
   const mobileMenuId = useId();
+  const closeMobileMenu = () => setIsMobileMenuOpen(false);
 
   useEffect(() => {
     setIsMobileMenuOpen(false);
@@ -48,7 +49,6 @@ export function SiteNav({ items, ariaLabel, variant = "header" }: SiteNavProps) 
 
   useEffect(() => {
     if (!isMobileMenuOpen) {
-      document.body.style.overflow = "";
       return;
     }
 
@@ -152,60 +152,55 @@ export function SiteNav({ items, ariaLabel, variant = "header" }: SiteNavProps) 
       {isMobileMenuOpen ? (
         <div className="mobile-nav-panel fixed inset-0 z-40 md:hidden">
           <div
-            className="absolute inset-0 bg-[rgba(27,21,18,0.34)] backdrop-blur-[3px]"
+            className="absolute inset-0 bg-[rgba(27,21,18,0.34)]"
             aria-hidden="true"
-            onClick={() => setIsMobileMenuOpen(false)}
+            onClick={closeMobileMenu}
           />
-          <nav
-            aria-label={ariaLabel}
-            id={mobileMenuId}
-            className="mobile-nav-drawer absolute inset-y-0 right-0 flex w-[min(24rem,88vw)] flex-col justify-start px-5 pb-8 pt-24"
-          >
-            <div className="mb-6 max-w-[18rem]">
-              <p className="text-[0.72rem] uppercase tracking-[0.3em] text-stone-500">Navigation</p>
-              <p className="mt-3 text-sm leading-6 text-stone-700">
-                Explore Bianca&apos;s profile, repertoire, performance gallery, private events, and contact details.
-              </p>
+          <div className="mobile-nav-drawer absolute inset-y-0 right-0 flex w-[min(24rem,88vw)] justify-end">
+            <div className="flex h-full w-full flex-col overflow-y-auto rounded-l-[2rem] bg-[#f7efe5] px-6 pb-[calc(2rem+env(safe-area-inset-bottom))] pt-[calc(6rem+env(safe-area-inset-top))] shadow-[-18px_0_44px_rgba(33,28,25,0.16)] ring-1 ring-[rgba(58,45,38,0.08)]">
+              <nav aria-label={ariaLabel} id={mobileMenuId} className="flex h-full flex-col">
+                <div className="mb-6 text-[0.72rem] uppercase tracking-[0.3em] text-stone-500">MENU</div>
+
+                <ul className="flex flex-col gap-3">
+                  {navItems.map((item, index) => {
+                    const isActive = isActiveRoute(pathname, item.href);
+                    const linkClassName = [
+                      "mobile-nav-item inline-flex min-h-14 items-center justify-between rounded-[1.15rem] border px-4 py-4 text-left text-[0.82rem] uppercase tracking-[0.22em] no-underline transition",
+                      isActive
+                        ? "border-bronze bg-bronze text-parchment"
+                        : "border-bronze/14 bg-[#fffaf4] text-ink hover:border-bronze/28 hover:bg-white"
+                    ].join(" ");
+
+                    return (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          aria-current={isActive ? "page" : undefined}
+                          className={linkClassName}
+                          style={{ animationDelay: `${index * 40}ms` }}
+                        >
+                          <span>{item.label}</span>
+                          <span
+                            aria-hidden="true"
+                            className={[
+                              "text-base leading-none transition-transform",
+                              isActive ? "rotate-45" : "translate-x-0.5"
+                            ].join(" ")}
+                          >
+                            +
+                          </span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+
+                <div className="mt-auto pt-8 text-[0.72rem] uppercase tracking-[0.22em] text-stone-500">
+                  LRSM BA (Hons) IGP
+                </div>
+              </nav>
             </div>
-
-            <ul className="flex flex-col gap-3">
-              {navItems.map((item, index) => {
-                const isActive = isActiveRoute(pathname, item.href);
-                const linkClassName = [
-                  "mobile-nav-item inline-flex min-h-14 items-center justify-between rounded-[1.4rem] border px-4 py-4 text-left text-[0.82rem] uppercase tracking-[0.22em] no-underline transition",
-                  isActive
-                    ? "border-bronze bg-bronze text-parchment shadow-[0_18px_40px_rgba(108,66,41,0.18)]"
-                    : "border-bronze/12 bg-[#fffaf4] text-ink shadow-[0_14px_34px_rgba(33,28,25,0.08)] hover:border-bronze/35 hover:bg-white"
-                ].join(" ");
-
-                return (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      aria-current={isActive ? "page" : undefined}
-                      className={linkClassName}
-                      style={{ animationDelay: `${index * 40}ms` }}
-                    >
-                      <span>{item.label}</span>
-                      <span
-                        aria-hidden="true"
-                        className={[
-                          "text-base leading-none transition-transform",
-                          isActive ? "rotate-45" : "translate-x-0.5"
-                        ].join(" ")}
-                      >
-                        +
-                      </span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-
-            <div className="mt-auto pt-8 text-[0.72rem] uppercase tracking-[0.22em] text-stone-600">
-              LRSM BA (Hons) IGP
-            </div>
-          </nav>
+          </div>
         </div>
       ) : null}
     </div>
