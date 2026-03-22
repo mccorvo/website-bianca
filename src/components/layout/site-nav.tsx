@@ -156,9 +156,9 @@ export function SiteNav({ items, ariaLabel, variant = "header" }: SiteNavProps) 
             aria-hidden="true"
             onClick={closeMobileMenu}
           />
-          <div className="mobile-nav-drawer absolute inset-y-0 right-0 flex w-[min(24rem,88vw)] justify-end">
-            <div className="flex h-full w-full flex-col overflow-y-auto rounded-l-[2rem] bg-[#f7efe5] px-6 pb-[calc(2rem+env(safe-area-inset-bottom))] pt-[calc(6rem+env(safe-area-inset-top))] shadow-[-18px_0_44px_rgba(33,28,25,0.16)] ring-1 ring-[rgba(58,45,38,0.08)]">
-              <nav aria-label={ariaLabel} id={mobileMenuId} className="flex h-full flex-col">
+          <div className="mobile-nav-drawer absolute right-0 top-0 h-screen w-[min(24rem,88vw)]">
+            <div className="flex h-screen min-h-screen w-full flex-col overflow-y-auto rounded-l-[2rem] bg-[#f7efe5] px-6 pb-[calc(2rem+env(safe-area-inset-bottom))] pt-[calc(6rem+env(safe-area-inset-top))] shadow-[-18px_0_44px_rgba(33,28,25,0.16)] ring-1 ring-[rgba(58,45,38,0.08)]">
+              <nav aria-label={ariaLabel} id={mobileMenuId} className="flex min-h-full flex-1 flex-col">
                 <div className="mb-6 text-[0.72rem] uppercase tracking-[0.3em] text-stone-500">MENU</div>
 
                 <ul className="flex flex-col gap-3">
